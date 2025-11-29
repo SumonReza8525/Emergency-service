@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Honlinet</title>
+    <!-- Tailwind & DaisyUi CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Header section -->
+    <header>
+      <nav class="flex justify-between items-center mx-auto p-5 shadow-sm">
+        <!-- Nav left container -->
+        <div class="flex justify-between items-center gap-1 pl-4">
+          <img class="w-[80px]" src="./assets/logo.png" alt="" />
+          <h1
+            class="text-3xl md:text-4xl font-extrabold manrope text-[#006747]"
+          >
+            Emergency <br />Service
+          </h1>
+        </div>
+
+        <!-- nav right container -->
+        <div
+          class="justify-center items-center hidden md:flex gap-6 lg:gap-20 pr-4"
+        >
+          <div
+            class="text-xl lg:text-2xl font-semibold px-4 py-2 rounded-3xl bg-[#41FF6B50]"
+          >
+            <span id="heart">0</span> Love
+          </div>
+          <div
+            class="text-xl lg:text-2xl font-semibold px-4 py-2 rounded-3xl bg-[#41FF6B50]"
+          >
+            <span id="star">100</span> star
+          </div>
+          <div
+            class="text-xl lg:text-2xl font-semibold px-4 py-2 rounded-3xl bg-[#41FF6B]"
+          >
+            <span id="copy">0</span> Copy
+          </div>
+        </div>
+        <!-- Dropdown div -->
+        <div class="dropdown dropdown-end md:hidden">
+          <div tabindex="0" role="button" class="btn m-1">Click ⬇️</div>
+          <ul
+            tabindex="-1"
+            class="dropdown-content menu bg-base-100 rounded-box z-1 w-32 px-6 py-2 shadow-sm"
+          >
+            <div class="text-lg font-semibold">
+              <span id="dropHeart">0</span> Love
+            </div>
+            <div class="text-xl font-semibold">
+              <span id="dropStar">100</span> star
+            </div>
+            <div class="text-xl font-semibold text-nowrap">
+              <span id="dropCopy">0</span> Copy
+            </div>
+          </ul>
+        </div>
+      </nav>
+      <!-- Hero section -->
+      <section
+        class="bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] flex justify-center items-center text-center py-15"
+      >
+        <div class="text-white">
+          <img
+            class="w-[120px] lg:w-[150px] mx-auto mb-5"
+            src="./assets/logo-dark.png"
+            alt=""
+          />
+          <h1
+            class="font-bold text-2xl md:text-3xl lg:text-4xl mb-3 text-nowrap"
+          >
+            জরুরি সেবা ডিরেক্টরি
+          </h1>
+          <p class="md:text-xl px-4">
+            Government Emergency Services at Your Fingertip – A Project by
+            Government of the People’s Republic of Bangladesh
+          </p>
+        </div>
+      </section>
+    </header>
+
+    <!-- Main section -->
+    <main class="w-11/12 mx-auto my-20 grid grid-cols-12 gap-0 md:gap-10">
+      <!-- card container -->
+      <div
+        id="container"
+        class="col-span-12 mx-auto lg:col-span-9 mb-16 lg:mb-0 grid lg:grid-cols-3 gap-8"
+      >
+        <!-- card 1-->
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">100</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+        <!-- card 2 -->
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+
+        <!-- card 3 -->
+
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+
+        <!-- card 4 -->
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+
+        <!-- card 5 -->
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+        <!-- card 6 -->
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+        <!-- card 7 -->
+
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+        <!-- card 8 -->
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+        <!-- card 9 -->
+        <div
+          class="p-5 space-y-3 rounded-xl shadow-[inset_0_4px_10px_#888888] w-[400px]"
+        >
+          <div class="flex justify-between items-center">
+            <img
+              class="w-[60px] bg-red-100 p-2 rounded-full"
+              src="./assets/fire-service.png"
+              alt=""
+            />
+            <p class="text-xl"><i class="fa-regular fa-heart"></i></p>
+          </div>
+          <div>
+            <h1 class="font-bold text-xl">জাতীয় জরুরি সেবা</h1>
+            <p class="text-gray-500">National Emergency</p>
+          </div>
+          <div class="mb-6">
+            <h1 class="text-2xl font-bold">999</h1>
+            <p class="w-fit px-5 py-1 bg-slate-200 rounded-3xl mt-2">
+              সার্বজনীন
+            </p>
+          </div>
+          <div class="flex justify-between items-center">
+            <button
+              class="px-10 text-xl rounded-xl py-2 border-2 border-gray-400 text-gray-400"
+            >
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+            <button
+              class="px-10 rounded-xl py-2 bg-[#006747] text-white text-xl"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Call
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- aside -->
+
+      <aside class="col-span-12 lg:col-span-3 border-2 shadow-xl p-8">
+        <div class="flex justify-between items-center mb-10 p-6">
+          <p class="text-xl">
+            <i class="fa-solid fa-clock-rotate-left"></i> Call History
+          </p>
+          <button
+            class="text-xl lg:text-2xl font-semibold px-8 py-2 rounded-3xl bg-[#05691b] text-white"
+          >
+            Clear
+          </button>
+        </div>
+        <div id="historyContainer" class="space-y-3">
+          <!-- card -->
+        </div>
+      </aside>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
