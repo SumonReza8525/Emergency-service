@@ -50,7 +50,7 @@ container.addEventListener("click", (e) => {
       const historyContainer = document.getElementById("historyContainer");
       const newDiv = document.createElement("div");
       newDiv.innerHTML = ` <div
-            class="flex justify-between items-center rounded-xl bg-orange-200 p-6 mb-5"
+            class="flex justify-between items-center rounded-xl  p-6 bg-white mb-5"
           >
             <div>
               <p>${textCopy}</p>
@@ -73,4 +73,8 @@ container.addEventListener("click", (e) => {
   } else {
     return;
   }
+});
+
+document.getElementById("clearBtn").addEventListener("click", () => {
+  document.getElementById("historyContainer").innerText = "";
 });
